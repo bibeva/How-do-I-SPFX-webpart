@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "how-do-i-client-side-solution",
+    "id": "ec783b32-f5e3-4f9b-a9d3-27d913bbc9e9",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "how-do-i description"
+      },
+      "longDescription": {
+        "default": "how-do-i description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "how-do-i Feature",
+        "description": "The feature that activates elements of the how-do-i solution.",
+        "id": "ea0aefbd-f3d5-414d-8821-f37c76678e29",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/how-do-i.sppkg"
+  }
+}

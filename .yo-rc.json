@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.21.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "how-do-i",
+    "libraryId": "ec783b32-f5e3-4f9b-a9d3-27d913bbc9e9",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "how-do-i",
+    "solutionShortDescription": "how-do-i description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
